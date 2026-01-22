@@ -1,0 +1,43 @@
+form{
+}
+#chat{
+    background-color: rgb(5, 197, 218);
+    padding: 20px;
+}
+
+#Contact{
+    background-color: rgb(251, 246, 246);
+    padding: 20px;
+}
+
+.paragraph{
+    color: aliceblue;
+}
+.par{
+    color: aliceblue;
+    text-align: center;
+}
+
+button{
+    background-color: rgb(79, 159, 250);
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+    margin-left: 80px;
+}
+
+label{
+    font-size: i8px;
+    font-family: sans-serif;
+}
+
+#Register{
+    text-align: center;
+}
+#chat1{
+    padding-top: 50px;
+    padding-left: 100px;
+}
+.main{
+    margin: 100px;
+}
